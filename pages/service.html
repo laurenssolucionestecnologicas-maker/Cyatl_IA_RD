@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crystal AI</title>
+  <!-- Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8BQMZ9ZY92"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-8BQMZ9ZY92');
+  </script>
+  <!-- Vinculación del CSS -->
+  <link rel="stylesheet" href="../assets/css/global.css">
+  <link rel="stylesheet" href="../assets/css/about-us.css">
+  <link rel="stylesheet" href="../assets/css/services.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="navbar__logo">
+      <img src="assets/images/logo.png" alt="Logo">
+    </div>
+    <button class="navbar__toggle" aria-label="Toggle Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="navbar__menu">
+      <li class="navbar__menu-item"><a href="index.html" class="navbar__menu-link active">Inicio</a></li>
+      <li class="navbar__menu-item"><a href="about-us.html" class="navbar__menu-link">Acerca de</a></li>
+      <li class="navbar__menu-item"><a href="services.html" class="navbar__menu-link">Servicios</a></li>
+      <li class="navbar__menu-item"><a href="team.html" class="navbar__menu-link">Equipo</a></li>
+      <li class="navbar__menu-item"><a href="https://crystalai.setmore.com/" target="_blank"
+          class="navbar__menu-link">Reservar</a></li>
+      <li class="navbar__menu-item"><a href="contact.html" class="navbar__menu-link">Contacto</a></li>
+    </ul>
+  </header>
+
+  <!-- Sección de Servicios -->
+  <section class="services">
+    <h2 class="services__title">Nuestros Servicios</h2>
+    <div class="services__grid">
+      <div class="services__card">
+        <img src="../assets/images/image04.jpg" alt="Adquisición de Equipos Tecnológicos" class="services__image">
+        <h3 class="services__card-title">Adquisición de Equipos Tecnológicos</h3>
+        <ul class="services__list">
+          <li>Suministro de hardware y dispositivos tecnológicos de última generación.</li>
+          <li>Gestión logística para importación, exportación y distribución.</li>
+        </ul>
+      </div>
+      <div class="services__card">
+        <img src="../assets/images/image01.jpg" alt="Consultoría Tecnológica" class="services__image">
+        <h3 class="services__card-title">Consultoría Tecnológica</h3>
+        <ul class="services__list">
+          <li>Diagnóstico y asesoramiento para optimización de procesos.</li>
+          <li>Estrategias de transformación digital adaptadas al cliente.</li>
+        </ul>
+      </div>
+      <div class="services__card">
+        <img src="../assets/images/image02.jpg" alt="Diseño de Soluciones Informáticas" class="services__image">
+        <h3 class="services__card-title">Diseño de Soluciones Informáticas</h3>
+        <ul class="services__list">
+          <li>Desarrollo de software personalizado.</li>
+          <li>Creación de sistemas para gestión empresarial.</li>
+          <li>Modelos e indicadores informáticos avanzados.</li>
+        </ul>
+      </div>
+      <div class="services__card">
+        <img src="../assets/images/image03.jpg" alt="Proyectos de Innovación Tecnológica" class="services__image">
+        <h3 class="services__card-title">Proyectos de Innovación Tecnológica</h3>
+        <ul class="services__list">
+          <li>Asesoría en conceptualización y desarrollo de proyectos.</li>
+          <li>Soluciones tecnológicas para mejora continua.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="services__button-container">
+      <a href="contact.html" class="btn btn-service">Contacto</a>
+    </div>
+  </section>
+
+  <!-- Sección de Planes -->
+  <section class="plans">
+    <h2 class="plans__title">Elige tu plan</h2>
+    <div class="plans__grid">
+      <!-- Plan 1: Consultoría Express -->
+      <div class="plans__card">
+        <div class="plans__header"></div>
+        <div class="plans__body">
+          <h3 class="plans__name">Consultoría Express</h3>
+          <p>Servicios Incluidos:</p>
+          <ul class="plans__features">
+            <li>Diagnóstico rápido</li>
+            <li>Recomendaciones tecnológicas</li>
+            <li>Orientación en sistemas y análisis</li>
+            <li>Resolución en tiempo real</li>
+          </ul>
+          <div class="plans__footer">
+            <button class="btn btn-modal" data-modal="modalPlan1">Información Requerida</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plan 2: Estrategia Personalizada -->
+      <div class="plans__card plans__card--featured">
+        <div class="plans__header"></div>
+        <div class="plans__body">
+          <h3 class="plans__name plans__name--featured">Estrategia Personalizada</h3>
+          <p>Servicios Incluidos:</p>
+          <ul class="plans__features">
+            <li>Evaluación del sistema actual</li>
+            <li>Diagnóstico de mejoras y soluciones</li>
+            <li>Hoja de ruta estratégica</li>
+            <li>Resumen y recomendaciones finales</li>
+          </ul>
+          <div class="plans__footer">
+            <button class="btn btn-modal" data-modal="modalPlan2">Información Requerida</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plan 3: Desarrollo de Soluciones -->
+      <div class="plans__card">
+        <div class="plans__header"></div>
+        <div class="plans__body">
+          <h3 class="plans__name">Desarrollo de Soluciones</h3>
+          <p>Etapas del Servicio:</p>
+          <ul class="plans__features">
+            <li>Fase de diagnóstico</li>
+            <li>Fase de propuesta</li>
+            <li>Fase de desarrollo</li>
+            <li>Fase de implementación y monitoreo</li>
+          </ul>
+          <div class="plans__footer">
+            <button class="btn btn-modal" data-modal="modalPlan3">Información Requerida</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modales con Formularios -->
+  <!-- Modal Plan 1 -->
+  <div id="modalPlan1" class="modal">
+    <div class="modal__content">
+      <span class="modal__close" data-modal="modalPlan1">&times;</span>
+      <h2 class="modal__title">Plan 1: Consultoría Express</h2>
+      <form id="formPlan1">
+        <input type="hidden" name="planId" value="plan1">
+        <label for="descripcionPlan1">Descripción del problema o tema a tratar (texto o video):</label>
+        <textarea id="descripcionPlan1" name="descripcionPlan1" required></textarea>
+
+        <label for="objetivosPlan1">Objetivos específicos de la sesión:</label>
+        <textarea id="objetivosPlan1" name="objetivosPlan1" required></textarea>
+
+        <label for="documentacionPlan1">Documentación relevante (modelos, informes, ejemplos):</label>
+        <input type="file" id="documentacionPlan1" name="documentacionPlan1" multiple>
+
+        <!-- Grupo de Contacto en Modal Plan 1 -->
+        <div id="contactosPlan1">
+          <div class="contacto-group">
+            <span class="remove-contact">&times;</span>
+            <div class="contacto-row">
+              <div class="contacto-col">
+                <label>Nombre:</label>
+                <input type="text" name="nombrePlan1[]" required>
+              </div>
+              <div class="contacto-col">
+                <label>Apellido:</label>
+                <input type="text" name="apellidoPlan1[]" required>
+              </div>
+            </div>
+            <div class="contacto-row">
+              <div class="contacto-col">
+                <label>Correo:</label>
+                <input type="email" name="correoPlan1[]" required>
+              </div>
+              <div class="contacto-col">
+                <label>Teléfono:</label>
+                <input type="tel" name="telefonoPlan1[]" required>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button type="button" class="btn-contact__info" id="agregarContactoPlan1">Agregar otro contacto</button>
+
+        <button type="submit" class="btn btn-modal">Enviar Información</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal Plan 2 -->
+  <div id="modalPlan2" class="modal">
+    <div class="modal__content">
+      <span class="modal__close" data-modal="modalPlan2">&times;</span>
+      <h2 class="modal__title">Plan 2: Estrategia Personalizada</h2>
+      <form id="formPlan2">
+        <input type="hidden" name="planId" value="plan2">
+
+        <label for="descripcionPlan2">Descripción detallada del problema o oportunidad:</label>
+        <textarea id="descripcionPlan2" name="descripcionPlan2" required></textarea>
+
+        <label for="objetivosPlan2">Objetivos concretos de la sesión:</label>
+        <textarea id="objetivosPlan2" name="objetivosPlan2" required></textarea>
+
+        <label for="infoPlan2">Información sobre sistemas, modelos o procesos:</label>
+        <textarea id="infoPlan2" name="infoPlan2" required></textarea>
+
+        <label for="archivosPlan2">Archivos o documentos técnicos:</label>
+        <input type="file" id="archivosPlan2" name="archivosPlan2" multiple>
+
+        <!-- Grupo de Contacto en Modal Plan 2 -->
+        <div id="contactosPlan2">
+          <div class="contacto-group">
+            <span class="remove-contact">&times;</span>
+            <div class="contacto-row">
+              <div class="contacto-col">
+                <label>Nombre:</label>
+                <input type="text" name="nombrePlan2[]" required>
+              </div>
+              <div class="contacto-col">
+                <label>Apellido:</label>
+                <input type="text" name="apellidoPlan2[]" required>
+              </div>
+            </div>
+            <div class="contacto-row">
+              <div class="contacto-col">
+                <label>Correo:</label>
+                <input type="email" name="correoPlan2[]" required>
+              </div>
+              <div class="contacto-col">
+                <label>Teléfono:</label>
+                <input type="tel" name="telefonoPlan2[]" required>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button type="button" class="btn-contact__info" id="agregarContactoPlan2">Agregar otro contacto</button>
+
+        <button type="submit" class="btn">Enviar Información</button>
+      </form>
+    </div>
+  </div>
+
+
+  <!-- Modal Plan 3 -->
+  <div id="modalPlan3" class="modal">
+    <div class="modal__content">
+      <span class="modal__close" data-modal="modalPlan3">&times;</span>
+      <h2 class="modal__title">Plan 3: Desarrollo de Soluciones</h2>
+      <form id="formPlan3">
+        <input type="hidden" name="planId" value="plan3">
+        <label for="objetivosPlan3">Objetivos generales y específicos del proyecto:</label>
+        <textarea id="objetivosPlan3" name="objetivosPlan3" required></textarea>
+
+        <label for="desafiosPlan3">Identificación de desafíos y necesidades:</label>
+        <textarea id="desafiosPlan3" name="desafiosPlan3" required></textarea>
+
+        <label for="sistemasPlan3">Información sobre sistemas actuales a mejorar o reemplazar:</label>
+        <textarea id="sistemasPlan3" name="sistemasPlan3" required></textarea>
+
+        <label for="accesoPlan3">Acceso a bases de datos, modelos o sistemas relevantes:</label>
+        <textarea id="accesoPlan3" name="accesoPlan3"></textarea>
+
+        <label for="plazosPlan3">Definición de plazos, presupuesto y puntos de control:</label>
+        <textarea id="plazosPlan3" name="plazosPlan3" required></textarea>
+
+        <button type="submit" class="btn">Enviar Información</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__wave">
+      <svg viewBox="0 0 1440 320" xmlns="http://www.w3.org/2000/svg">
+        <path fill="#00194d"
+          d="M0,224L60,213.3C120,203,240,181,360,192C480,203,600,245,720,256C840,267,960,245,1080,213.3C1200,181,1320,139,1380,117.3L1440,96L1440,320L1380,320C1320,320,1200,320,1080,320C960,320,840,320,720,320C600,320,480,320,360,320C240,320,120,320,60,320L0,320Z">
+        </path>
+      </svg>
+    </div>
+    <div class="footer__container">
+      <h2 class="footer__title">¿Consúltanos!</h2>
+      <div class="footer__container__contact-btn">
+        <a href="contact.html" class="btn btn-footer">Contacto</a>
+      </div>
+    </div>
+    <div class="footer__credits">
+      <p>© 2024 Crystal AI | Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/service.js"></script>
+</body>
+
+</html>

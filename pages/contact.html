@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8BQMZ9ZY92"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-8BQMZ9ZY92');
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crystal AI</title>
+    <link rel="stylesheet" href="../assets/css/global.css">
+    <link rel="stylesheet" href="../assets/css/contact.css">
+  <link rel="icon" type="image/x-icon" href="../assets/images/favicon.ico">
+
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="navbar__logo">
+            <img src="../assets/images/logo.png" alt="Logo">
+        </div>
+        <button class="navbar__toggle" aria-label="Toggle Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul class="navbar__menu">
+            <li class="navbar__menu-item"><a href="../index.html" class="navbar__menu-link">Inicio</a></li>
+            <li class="navbar__menu-item"><a href="./about-us.html" class="navbar__menu-link">Acerca de</a></li>
+            <li class="navbar__menu-item"><a href="./service.html" class="navbar__menu-link">Servicios</a></li>
+            <li class="navbar__menu-item"><a href="./team.html" class="navbar__menu-link">Equipo</a></li>
+            <li class="navbar__menu-item"><a href="https://crystalai.setmore.com/" target="_blank" class="navbar__menu-link">Reservar</a></li>
+            <li class="navbar__menu-item"><a href="./contact.html" class="navbar__menu-link active">Contacto</a></li>
+            <!-- <li class="navbar__menu-item"><a href="#" class="navbar__menu-link">Blog</a></li> -->
+        </ul>
+    </header>
+
+    <section class="contact">
+        <div class="contact__container">
+          <div class="contact__info">
+            <h2 class="contact__title">Contáctanos</h2>
+            <p class="contact__description">
+              En Crystal AI estamos aquí para ayudarte a potenciar tu negocio con soluciones innovadoras basadas en inteligencia artificial. Escríbenos al correo.
+            </p>
+          </div>
+          <form id="contactForm" method="post" class="contact__form">
+            <div class="contact__form-group">
+              <label for="name" class="contact__label">Nombre</label>
+              <input type="text" id="name" name="name" class="contact__input" required />
+            </div>
+            <div class="contact__form-group">
+                <label for="last_name" class="contact__label">Apellido</label>
+                <input type="text" id="last_name" name="last_name" class="contact__input" required />
+              </div>
+            <div class="contact__form-group">
+              <label for="email" class="contact__label">Correo electrónico <span>(obligatorio)</span></label>
+              <input type="email" id="email" name="email" class="contact__input" required />
+            </div>
+            <div class="contact__form-group">
+
+              </div>
+            <div class="contact__form-group">
+              <label for="details" class="contact__label">Mensaje <span>(obligatorio)</span></label>
+              <textarea id="detail" name="details" rows="5" class="contact__textarea" required></textarea>
+            </div>
+            <div class="contact__form-group">
+                
+              </div>
+            <div class="contact__form-group">
+                <button type="submit" class="btn btn__contact">Enviar</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="map">
+        <div class="map__container">
+          <div class="map__content">
+            <iframe
+              class="map__iframe"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3783.4756057281334!2d-69.91133768537906!3d18.483462487429496!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8eaf893f0f2e70fb%3A0x8b780ee888f3e0ec!2sSanto%20Domingo!5e0!3m2!1sen!2sdo!4v1695836922836!5m2!1sen!2sdo"
+              allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <div class="map__info">
+              <p class="map__address">General Luperón No. 53 Entre Hostos y Meriño. Zona Colonial. Distrito Nacional</p>
+              <p class="map__phone">+1 (809) 870-3874</p>
+              <p class="map__email">info@crystalaidr.com</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      
+
+
+    <footer class="footer">
+        <div class="footer__wave">
+            <svg viewBox="0 0 1440 320" xmlns="http://www.w3.org/2000/svg">
+                <path fill="#00194d"
+                    d="M0,224L60,213.3C120,203,240,181,360,192C480,203,600,245,720,256C840,267,960,245,1080,213.3C1200,181,1320,139,1380,117.3L1440,96L1440,320L1380,320C1320,320,1200,320,1080,320C960,320,840,320,720,320C600,320,480,320,360,320C240,320,120,320,60,320L0,320Z">
+                </path>
+            </svg>
+        </div>
+        <div class="footer__container">
+            <h2 class="footer__title">¿Consúltanos!</h2>
+            <div class="footer__container__contact-btn">
+              <a href="./pages/contact.html" class="btn btn-footer">Contacto</a>
+            </div>
+        </div>
+        <div class="footer__credits">
+            <p>
+                © 2024 Crystal AI | Todos los derechos reservados.
+            </p>
+        </div>
+    </footer>
+
+
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+          const form = document.getElementById('contactForm');
+
+          form.addEventListener('submit', function (e) {
+              e.preventDefault();
+
+              const data = {
+                  name: form.querySelector('[name="name"]').value,
+                  last_name: form.querySelector('[name="last_name"]').value,
+                  email: form.querySelector('[name="email"]').value,
+                  details: form.querySelector('[name="details"]').value
+              };
+
+              fetch('https://laurens-api.onrender.com/api/crystalIA/submit', {
+                  method: 'POST',
+                  headers: {
+                      'Content-Type': 'application/json'
+                  },
+                  body: JSON.stringify(data)
+              })
+                  .then(response => response.json().then(data => {
+                      if (!response.ok) {
+                          console.error("Errores de validación: ", data.errors);
+                      } else {
+                          console.log("Envío exitoso");
+                      }
+                  }))
+                  .catch(error => {
+                      console.error("Error en el envío: ", error);
+                  });
+          });
+      });
+
+  </script>
+</body>
+<script src="../assets/js/main.js"></script>
+
+</html>

@@ -1,0 +1,58 @@
+:root {
+    /* Variables de colores */
+    --primary-color: #00194d;
+    --secondary-color: #ffffff;
+    --accent-color: #ffa500;
+  
+    /* Variables de tipografía */
+    --font-family: 'Arial', sans-serif;
+    --font-size: 16px; 
+    
+    /* Tamaños específicos */
+    --title-font-size-extra-big: 36px;
+    --title-font-size: 26px;
+    --subtitle-font-size: 20px;
+    --normal-text-font-size: 13px;
+  
+    /* Pesos de fuente */
+    --title-font-weight: 700;
+    --subtitle-font-weight: 600;
+    --normal-text-font-weight: 200;
+  
+    /* Otros */
+    --padding-xs: 5px;
+    --padding-sm: 10px;
+    --padding-md: 15px;
+    --padding-xl: 20px;
+    --padding-xxl: 40px;
+
+    --margin-xs: 5px;
+    --margin-sm: 10px;
+    --margin-md: 15px;
+    --margin-xl: 20px;
+    --margin-xxl: 40px;
+    
+    --border-radius-xs: 5px;
+    --border-radius-sm: 10px;
+    --border-radius-md: 15px;
+    --border-radius-xl: 20px;
+    --border-radius-xxl: 40px;
+    --border-radius-rounded: 100px;
+
+    --gap-xs: 5px;
+    --gap-sm: 10px;
+    --gap-md: 15px;
+    --gap-xl: 20px;
+    --gap-xxl: 40px;
+
+    --logo-size: 50px;
+  }
+
+  @media (min-width: 1441px) {
+    :root {
+        --title-font-size-extra-big: 42px;
+        --title-font-size: 34px;
+        --subtitle-font-size: 28px;
+        --normal-text-font-size: 20px;
+    }
+}
